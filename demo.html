@@ -4,9 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="demo.js"></script>
 </head>
 <body>
-    
+    <h1 >Hello</h1>
+    <button onclick="text()">button</button>
+    <script >
+        // setTimeout(() => {
+        //     console.log("Asynchronous Programming");
+        // }, 2000);
+        // const a = function (){
+        //     console.log("Programming");
+        // }
+        // setTimeout(a,2000)
+        const text = function(){
+            document.querySelector("h1").innerText = "Asynchronous Programming";
+        }
+        //setTimeout(text,2000)
+    </script>
+    <h2>Welcome</h2>
 </body>
 </html>
